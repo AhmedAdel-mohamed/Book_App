@@ -1,3 +1,4 @@
+import 'package:bookly_app/constants.dart';
 import 'package:bookly_app/features/splash/presentation/views/splash_view.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
@@ -13,7 +14,10 @@ class Bookly extends StatelessWidget {
   Widget build(BuildContext context) {
    return GetMaterialApp(
     debugShowCheckedModeBanner: false,
-    home: SplashView(),
+    theme: ThemeData().copyWith(
+      scaffoldBackgroundColor: KPrimaryColor
+    ),
+    home: const SplashView(),
    );
   }
 } 
